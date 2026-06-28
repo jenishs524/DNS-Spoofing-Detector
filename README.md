@@ -1,5 +1,9 @@
 # DNS-Spoofing-Detector
 
+
+DNS Spoofing Detection Tool
+It is a real‑time DNS spoofing detector that identifies when an attacker tries to redirect traffic by poisoning DNS replies. Unlike basic sniffers, this tool validates DNS responses against a trusted upstream resolver (Cloudflare 1.1.1.1), ensuring high accuracy and low false positives.
+
 🎯 Objective
 
 To detect DNS cache poisoning and man‑in‑the‑middle (MITM) attacks at the DNS level. Attackers often spoof DNS replies to redirect users to malicious websites (phishing, malware distribution). This tool monitors network traffic, extracts DNS responses, and cross‑validates them with a trusted, secure DNS resolver.
